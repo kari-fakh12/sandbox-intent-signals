@@ -32,6 +32,7 @@ callosum
 camelaiorg
 cap
 celestoai
+celonis
 chainguard
 checkatrade
 circuithub
