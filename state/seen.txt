@@ -80,6 +80,7 @@ hackerai
 harbor
 harvey
 hash
+hawk
 hexa
 hud
 huggingface
