@@ -1,0 +1,3 @@
+found,company,score,signals,why,evidence_url,more_evidence,website,sources
+2026-11-30,nokodo,40,competitor_sdk,+40 nokodo-labs/os1 imports the E2B SDK,https://github.com/nokodo-labs/os1/blob/1fc4e06666ca8bb5e5f97e51b6386d2325561b74/backend/api/e2b.py,,nokodo.net,github
+2026-11-30,Tin Computer,40,competitor_sdk_example;ai_agent,+20 tin-computer/tin uses the E2B SDK in an example or integration | +20 GitHub profile or repo describes AI agents,https://github.com/tin-computer/tin/blob/9a1d849ad085c081f77c3085b936c3d991c6e2ca/sandbox/linkedin/template.py,https://github.com/tin-computer,tin.computer,github
