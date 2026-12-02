@@ -141,6 +141,7 @@ oppopersonalai
 orbital
 oura
 paperclip
+pavoai
 pensar
 perk
 perplexity
@@ -183,6 +184,7 @@ struktoai
 supabase
 superagent
 superagenticai
+surfly
 sweagent
 taktile
 tavily
