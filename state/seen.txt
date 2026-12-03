@@ -52,6 +52,7 @@ cursor
 datadog
 dataelem
 dataintelligencelabhku
+datasnipper
 datastax
 davis7
 daydreams
@@ -135,6 +136,7 @@ omnigent
 omnirushai
 openai
 opencmit
+openinspect
 openrouterlabs
 openthoughts
 oppopersonalai
