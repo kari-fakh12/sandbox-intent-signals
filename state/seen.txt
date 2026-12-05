@@ -144,6 +144,7 @@ orbital
 oura
 paperclip
 pavoai
+pennylanesas
 pensar
 perk
 perplexity
