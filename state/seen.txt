@@ -65,6 +65,7 @@ dynamiq
 e2e
 elevenlabs
 emailtowebhook
+encore
 evo
 factory
 fiblabtsinghuauniversity

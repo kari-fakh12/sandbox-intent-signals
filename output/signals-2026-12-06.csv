@@ -1,0 +1,2 @@
+found,company,score,signals,why,evidence_url,more_evidence,website,sources
+2026-12-06,Encore,40,competitor_sdk_example;ai_agent,+20 encoredev/examples uses the Daytona SDK in an example or integration | +20 GitHub profile or repo describes AI agents,https://github.com/encoredev/examples/blob/a9df4bccabac76bcff822a0c6dca08edbc354119/ts/daytona/package.json,https://github.com/encoredev,https://encore.dev,github
