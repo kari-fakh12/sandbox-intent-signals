@@ -104,6 +104,7 @@ langchain
 langdock
 langgenius
 lightdash
+linnworks
 llamaindex
 llmkira
 localstack
