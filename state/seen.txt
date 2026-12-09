@@ -220,6 +220,7 @@ voltagent
 vstorm
 waracle
 wasmer
+woltenglish
 xai
 xlanglab
 xyzailab
