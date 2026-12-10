@@ -77,6 +77,7 @@ ginlixai
 gitlab
 glean
 google
+grafanalabs
 grills
 hackerai
 harbor
@@ -167,6 +168,7 @@ reactnativevibecode
 recaredeutschlandgmbh
 relevanceai
 remanence
+rematiqgmbh
 remotewoman
 replit
 rhebogmbh
@@ -200,6 +202,7 @@ tella
 tencentcloud
 tencentcloudadp
 themarinproject
+tide
 tincomputer
 togetherai
 topoteretes
