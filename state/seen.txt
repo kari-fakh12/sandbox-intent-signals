@@ -68,6 +68,7 @@ emailtowebhook
 encore
 evo
 factory
+faculty
 fiblabtsinghuauniversity
 firecrawl
 firmus
