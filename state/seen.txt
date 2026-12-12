@@ -224,6 +224,7 @@ voltagent
 vstorm
 waracle
 wasmer
+wolt
 woltenglish
 xai
 xlanglab
