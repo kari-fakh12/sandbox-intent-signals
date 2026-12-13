@@ -183,6 +183,7 @@ scaleai
 sentientfoundation
 sentinellabs
 sierra
+signalai
 sim
 skywork
 sona
