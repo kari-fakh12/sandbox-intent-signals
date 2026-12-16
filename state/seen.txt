@@ -180,6 +180,7 @@ roomote
 rucdatalab
 sambanova
 scaleai
+seldon
 sentientfoundation
 sentinellabs
 sierra
