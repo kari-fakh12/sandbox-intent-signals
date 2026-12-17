@@ -190,6 +190,7 @@ skywork
 sona
 sourcegraph
 spartacommodities
+steuerboard
 struktoai
 supabase
 superagent
