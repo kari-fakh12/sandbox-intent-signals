@@ -6,6 +6,7 @@ adthena
 afkaiinc
 ag2ai
 agenta
+agenticaproject
 agenticsfoundation
 agno
 aibuilderclub

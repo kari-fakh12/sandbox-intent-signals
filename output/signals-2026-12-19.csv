@@ -1,0 +1,2 @@
+found,company,score,signals,why,evidence_url,more_evidence,website,sources
+2026-12-19,Agentica Project,60,competitor_sdk;ai_agent,+40 agentica-project/rllm imports the E2B SDK | +20 GitHub profile or repo describes AI agents,https://github.com/agentica-project/rllm/blob/7b47687f6a9ef1bf5cbd56dd1af61fff08c4b0e4/rllm/tools/code_tools/e2b_tool.py,https://github.com/agentica-project,www.agentica-project.com,github
