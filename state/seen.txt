@@ -51,6 +51,7 @@ coreweaveu
 crewai
 cua
 cursor
+darwinagent
 datadog
 dataelem
 dataintelligencelabhku
@@ -69,6 +70,7 @@ elevenlabs
 emailtowebhook
 encore
 evo
+experienceinc
 factory
 faculty
 fiblabtsinghuauniversity

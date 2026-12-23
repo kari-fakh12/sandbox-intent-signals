@@ -1,0 +1,3 @@
+found,company,score,signals,why,evidence_url,more_evidence,website,sources
+2026-12-23,Darwin-Agent,40,competitor_sdk,+40 Darwin-Agent/HarnessX imports the E2B SDK,https://github.com/Darwin-Agent/HarnessX/blob/ccb411691343d06b4a5c44c4e11104d694318e8f/harnessx/sandbox/e2b.py,,https://darwin-agent.github.io/,github
+2026-12-23,Experience Inc.,40,competitor_sdk,+40 theexperiencecompany/gaia imports the E2B SDK,https://github.com/theexperiencecompany/gaia/blob/07c54f09ca58badc886597d653cc9281ae468125/apps/api/app/services/agent_lab/agents_saves.py,,opensource.heygaia.io,github
