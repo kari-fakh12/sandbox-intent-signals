@@ -42,6 +42,7 @@ clariness
 clarinessgmbh
 clickhouse
 coder
+codesphere
 codewithantonio
 cognition
 cohere
@@ -193,6 +194,7 @@ sim
 skywork
 sona
 sourcegraph
+spacexglobal
 spartacommodities
 steuerboard
 struktoai
