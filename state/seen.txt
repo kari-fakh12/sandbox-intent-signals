@@ -47,6 +47,7 @@ codewithantonio
 cognition
 cohere
 computesdk
+convergeailabs
 copilotkit
 coreweaveu
 crewai

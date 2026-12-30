@@ -1,0 +1,2 @@
+found,company,score,signals,why,evidence_url,more_evidence,website,sources
+2026-12-30,Converge AI Labs,40,competitor_sdk_example;ai_agent,+20 converge-ai-labs/agent-foundation uses the E2B SDK in an example or integration | +20 GitHub profile or repo describes AI agents,https://github.com/converge-ai-labs/agent-foundation/blob/fba676a458b80fd333a7314d3ccda7ee1a6f13f8/examples/environment-provider/desktop_template.py,https://github.com/converge-ai-labs,https://a13n.dev,github
