@@ -1,0 +1,2 @@
+found,company,score,signals,why,evidence_url,more_evidence,website,sources
+2027-01-02,Polished,40,competitor_sdk,+40 polishedsh/sandbox-sdk imports the Daytona SDK,https://github.com/polishedsh/sandbox-sdk/blob/557626f34979363aa833b6be2d31f1cbf7fd7293/bench/package.json,,https://polished.sh,github
